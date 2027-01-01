@@ -11,7 +11,7 @@ Pour ajouter un sujet, ajouter une ligne au tableau. Pour changer l'ordre, dépl
 | 3 | Freelance ou agence web à Amiens : que choisir ? | freelance ou agence web | /services/site-vitrine/, /blog/prix-site-web-amiens-2026/ | à écrire |
 | 4 | Wix, WordPress ou site sur-mesure : que choisir en 2026 ? | Wix ou site sur-mesure | /services/site-vitrine/, /services/developpement-astro-nextjs/ | à écrire |
 | 5 | Ce que doit contenir le site d'un praticien bien-être | site internet praticien bien-être | /site-internet/praticien-bien-etre/, /services/site-vitrine/ | à écrire |
-| 6 | Fiche Google : le guide pour les indépendants d'Amiens | optimiser fiche Google Business Profile | /services/seo-semantique-technique/, /blog/referencement-local-amiens-apparaitre-sur-google/ | à écrire |
+| 6 | Fiche Google : le guide pour les indépendants d'Amiens | optimiser fiche Google Business Profile | /services/seo-semantique-technique/, /blog/referencement-local-amiens-apparaitre-sur-google/ | brouillon (PR) |
 | 7 | Site de coach : les pages indispensables pour remplir son agenda | site internet coach | /site-internet/coach/, /services/strategie-digitale/ | à écrire |
 | 8 | Pourquoi mon site est lent, et pourquoi ça coûte des clients | site internet lent | /services/developpement-astro-nextjs/, /services/maintenance-evolution/ | à écrire |
 | 9 | Artisan : recevoir plus de demandes de devis grâce à son site | site internet artisan devis | /site-internet/artisan/, /services/site-vitrine/ | à écrire |
